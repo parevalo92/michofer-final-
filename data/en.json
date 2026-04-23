@@ -1,0 +1,32 @@
+{
+  "header": {
+    "home-menu": "Home",
+    "about-menu": "About us",
+    "services-menu": "Services",
+    "gallery-menu": "Gallery",
+    "contact-menu": "Contact us"
+  },
+  "hero": {
+    "hero-title": "MiChofer.sv is your driver",
+    "hero-subtitle": "Travel with personalized attention",
+    "hero-description": "A new way to move around"
+  },
+  "hero-botton": {
+    "order-now": "Download the App",
+    "contact-us": "Our Services"
+  },
+  "about-section": {
+    "ab-title": "About us",
+    "ab-description": "We are a 100% Salvadoran company."
+  },
+  "our-services": {
+    "os-title": "Our services",
+    "os-title0": "One way",
+    "os-title1": "Outstation",
+    "os-title2": "VIP Time Rentals",
+    "os-title3": "MiChofer",
+    "os-description0": "For express point-to-point trips",
+    "os-description2": "Vehicle and driver at your disposal with no mandatory destination",
+    "os-description3": "A driver at your disposal to drive your own vehicle."
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post | MiChofer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header scrolled">
+    <nav class="navbar container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../img/logo.png" alt="MiChofer Logo" class="logoimg">
+      </a>
+      <ul class="nav-menu" style="transform:none; position:static; height:auto; width:auto; background:none; padding:0;">
+        <li><a href="../blog.html" class="nav-link">Volver al blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="padding-top: 140px;">
+    <section class="section-space">
+      <div class="container">
+        <article class="glass" style="border-radius: 28px; overflow: hidden;" id="post-container">
+          <div class="blog-card-content">
+            <span class="blog-tag">Cargando...</span>
+            <h1 class="section-title">Cargando artículo</h1>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    async function loadSinglePost() {
+      const container = document.getElementById("post-container");
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get("slug");
+
+      try {
+        const response = await fetch("./posts.json");
+        const posts = await response.json();
+        const post = posts.find(item => item.slug === slug);
+
+        if (!post) {
+          container.innerHTML = `
+            <div class="blog-card-content">
+              <span class="blog-tag">No encontrado</span>
+              <h1 class="section-title">Artículo no encontrado</h1>
+              <p class="section-text">Revisa el slug o agrega el contenido en <strong>blog/posts.json</strong>.</p>
+            </div>
+          `;
+          return;
+        }
+
+        container.innerHTML = `
+          <img src="../${post.image}" alt="${post.title}" style="width:100%;max-height:420px;object-fit:cover;">
+          <div class="blog-card-content">
+            <span class="blog-tag">${post.category}</span>
+            <h1 class="section-title">${post.title}</h1>
+            <p class="section-text">${post.date}</p>
+            <div style="margin-top:20px; color: var(--text-soft); line-height:1.9; font-size:1.05rem;">
+              ${post.content}
+            </div>
+          </div>
+        `;
+      } catch (error) {
+        container.innerHTML = `
+          <div class="blog-card-content">
+            <span class="blog-tag">Error</span>
+            <h1 class="section-title">No se pudo cargar el artículo</h1>
+            <p class="section-text">Verifica el archivo <strong>blog/posts.json</strong>.</p>
+          </div>
+        `;
+      }
+    }
+
+    loadSinglePost();
+  </script>
+</body>
+</html>

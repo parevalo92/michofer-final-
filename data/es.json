@@ -1,0 +1,32 @@
+{
+  "header": {
+    "home-menu": "Inicio",
+    "about-menu": "Sobre nosotros",
+    "services-menu": "Servicios",
+    "gallery-menu": "Galería",
+    "contact-menu": "Contáctanos"
+  },
+  "hero": {
+    "hero-title": "MiChofer.sv es tu chofer",
+    "hero-subtitle": "Viaja con una atención personalizada",
+    "hero-description": "Una nueva forma de movilizarte"
+  },
+  "hero-botton": {
+    "order-now": "Bajar la App",
+    "contact-us": "Nuestros Servicios"
+  },
+  "about-section": {
+    "ab-title": "Sobre nosotros",
+    "ab-description": "Somos una empresa 100% salvadoreña."
+  },
+  "our-services": {
+    "os-title": "Nuestros servicios",
+    "os-title0": "One way",
+    "os-title1": "Outstation",
+    "os-title2": "VIP Time Rentals",
+    "os-title3": "MiChofer",
+    "os-description0": "Para viajes express de punto a punto",
+    "os-description2": "Vehículo y chofer a tu disposición sin destinos obligatorios",
+    "os-description3": "Chofer a tu disposición y llega a la ubicación del vehículo a manejar."
+  }
+}

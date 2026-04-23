@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "bienvenido-a-michofer",
+    "title": "Bienvenido al nuevo blog de MiChofer",
+    "excerpt": "Conoce el nuevo espacio donde compartiremos noticias, novedades y contenido útil sobre movilidad premium.",
+    "category": "Noticias",
+    "date": "2026-04-23",
+    "image": "img/blog-placeholder.jpg",
+    "content": "<p>Bienvenido al nuevo blog de MiChofer. Este espacio ha sido creado para compartir contigo noticias, novedades, consejos y actualizaciones sobre nuestros servicios.</p><p>Aquí podrás conocer más sobre nuestras modalidades de viaje, recomendaciones para movilizarte con comodidad y anuncios importantes sobre la evolución de nuestra plataforma.</p><p>Muy pronto estaremos publicando más contenido para mantenerte siempre informado.</p>"
+  },
+  {
+    "slug": "nuevo-servicio-vip",
+    "title": "Descubre nuestro servicio VIP Time Rentals",
+    "excerpt": "Una opción diseñada para quienes buscan un chofer y vehículo disponibles por hora con máxima flexibilidad.",
+    "category": "Servicios",
+    "date": "2026-04-24",
+    "image": "img/blog-vip.jpg",
+    "content": "<p>VIP Time Rentals es uno de los servicios más exclusivos de MiChofer. Está pensado para quienes necesitan un vehículo y un chofer a disposición durante varias horas, sin un trayecto fijo obligatorio.</p><p>Este servicio es ideal para reuniones de negocios, eventos especiales, visitas a múltiples destinos o simplemente para quienes desean mayor comodidad y control de su tiempo.</p><p>Con MiChofer VIP Time Rentals, la experiencia de movilidad se adapta completamente a tus necesidades.</p>"
+  },
+  {
+    "slug": "tips-para-un-viaje-seguro",
+    "title": "5 tips para disfrutar un viaje más seguro y cómodo",
+    "excerpt": "Algunas recomendaciones simples para aprovechar mejor tu experiencia de movilidad con MiChofer.",
+    "category": "Consejos",
+    "date": "2026-04-25",
+    "image": "img/blog-seguridad.jpg",
+    "content": "<p>Viajar con comodidad también implica tomar en cuenta ciertos detalles antes de iniciar tu trayecto.</p><ul><li>Reserva con anticipación cuando tengas una agenda definida.</li><li>Confirma el tipo de servicio que mejor se adapta a tu necesidad.</li><li>Ten lista la información de tu destino para agilizar la salida.</li><li>Si tu viaje incluye varias paradas, notifícalo desde el inicio.</li><li>Disfruta el trayecto con la tranquilidad de contar con atención profesional.</li></ul><p>En MiChofer trabajamos para que cada experiencia sea segura, eficiente y personalizada.</p>"
+  }
+]
