@@ -1,22 +1,45 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog | MiChofer</title>
+  <meta name="description" content="Noticias, novedades y contenido editorial de MiChofer.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header scrolled">
+  <div class="cursor-glow"></div>
+
+  <header class="site-header scrolled" id="header">
     <nav class="navbar container">
       <a href="index.html" class="nav-logo">
-        <img src="img/logomf.png" alt="MiChofer Logo" class="logoimg">
+        <img src="img/logo.png" alt="MiChofer Logo" class="logoimg">
       </a>
-      <ul class="nav-menu" style="transform:none; position:static; height:auto; width:auto; background:none; padding:0;">
-        <li><a href="index.html" class="nav-link">Volver al inicio</a></li>
+
+      <button id="menu-open-button" class="menu-toggle" aria-label="Abrir menú">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <button id="menu-close-button" class="menu-close" aria-label="Cerrar menú">
+          <i class="fas fa-times"></i>
+        </button>
+
+        <li><a href="index.html#hero" class="nav-link" data-section="header" data-value="home-menu">Inicio</a></li>
+        <li><a href="index.html#about" class="nav-link" data-section="header" data-value="about-menu">Sobre nosotros</a></li>
+        <li><a href="index.html#services" class="nav-link" data-section="header" data-value="services-menu">Servicios</a></li>
+        <li><a href="index.html#how-it-works" class="nav-link" data-section="header" data-value="how-menu">Cómo funciona</a></li>
+        <li><a href="blog.html" class="nav-link" data-section="header" data-value="blog-menu">Blog</a></li>
+        <li><a href="index.html#contactus" class="nav-link" data-section="header" data-value="contact-menu">Contáctanos</a></li>
+
+        <div class="langbuttons">
+          <button class="lang-btn active" data-language="es">ES</button>
+          <button class="lang-btn" data-language="en">EN</button>
+        </div>
       </ul>
     </nav>
   </header>
@@ -25,9 +48,11 @@
     <section class="section-space">
       <div class="container">
         <div class="section-heading reveal visible">
-          <span class="eyebrow">Blog MiChofer</span>
-          <h1 class="section-title">Artículos y novedades</h1>
-          <p class="section-text">Este espacio está listo para crecer con tus publicaciones.</p>
+          <span class="eyebrow" data-section="blog-page" data-value="eyebrow">Blog</span>
+          <h1 class="section-title" data-section="blog-page" data-value="title">Artículos y novedades</h1>
+          <p class="section-text" data-section="blog-page" data-value="text">
+            Explora noticias, lanzamientos, consejos y contenido editorial de MiChofer.
+          </p>
         </div>
 
         <div class="blog-grid" id="blog-list"></div>
@@ -35,9 +60,55 @@
     </section>
   </main>
 
+  <footer class="footer-section premium-footer">
+    <div class="container">
+      <div class="footer-top glass">
+        <div class="footer-brand">
+          <img src="img/logomf.png" alt="MiChofer" class="footer-logo">
+          <p class="footer-copy" data-section="footer" data-value="copy">© 2026 MiChofer. Premium mobility experience.</p>
+          <p class="footer-description" data-section="footer" data-value="description">
+            Movilidad premium con atención personalizada, seguridad y servicio diseñado para cada trayecto.
+          </p>
+          <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-1-title">Navegación</h4>
+          <a href="index.html#hero" data-section="footer" data-value="link-1">Inicio</a>
+          <a href="index.html#services" data-section="footer" data-value="link-2">Servicios</a>
+          <a href="blog.html" data-section="footer" data-value="link-3">Blog</a>
+          <a href="index.html#contactus" data-section="footer" data-value="link-4">Contacto</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-2-title">Servicios</h4>
+          <a href="index.html#services" data-section="footer" data-value="service-1">One way</a>
+          <a href="index.html#services" data-section="footer" data-value="service-2">Outstation</a>
+          <a href="index.html#services" data-section="footer" data-value="service-3">VIP Time Rentals</a>
+          <a href="index.html#services" data-section="footer" data-value="service-4">MiChofer</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-3-title">Descarga la app</h4>
+          <p data-section="footer" data-value="download-title">Descarga nuestra app</p>
+          <div class="store-logos">
+            <a href="#"><img src="img/appstorelogo.png" alt="App Store"></a>
+            <a href="#"><img src="img/playstorelogo.png" alt="Play Store"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
   <script>
     async function loadPosts() {
       const blogList = document.getElementById("blog-list");
+      const currentLang = localStorage.getItem("language") || "es";
 
       try {
         const response = await fetch("blog/posts.json");
@@ -47,9 +118,12 @@
           blogList.innerHTML = `
             <article class="blog-card glass">
               <div class="blog-card-content">
-                <span class="blog-tag">Vacío por ahora</span>
-                <h3>No hay artículos publicados todavía</h3>
-                <p>Cuando agregues posts en <strong>blog/posts.json</strong>, aparecerán aquí automáticamente.</p>
+                <span class="blog-tag">${currentLang === "es" ? "Vacío por ahora" : "Empty for now"}</span>
+                <h3>${currentLang === "es" ? "No hay artículos publicados todavía" : "No articles published yet"}</h3>
+                <p>${currentLang === "es"
+                  ? 'Cuando agregues posts en <strong>blog/posts.json</strong>, aparecerán aquí automáticamente.'
+                  : 'Once you add posts in <strong>blog/posts.json</strong>, they will appear here automatically.'}
+                </p>
               </div>
             </article>
           `;
@@ -57,13 +131,15 @@
         }
 
         blogList.innerHTML = posts.map(post => `
-          <article class="blog-card glass">
-            <img src="${post.image}" alt="${post.title}">
+          <article class="blog-card glass reveal visible">
+            <img src="${post.image}" alt="${post.title[currentLang]}">
             <div class="blog-card-content">
-              <span class="blog-tag">${post.category}</span>
-              <h3>${post.title}</h3>
-              <p>${post.excerpt}</p>
-              <a class="text-link" href="blog/single.html?slug=${post.slug}">Leer más</a>
+              <span class="blog-tag">${post.category[currentLang]}</span>
+              <h3>${post.title[currentLang]}</h3>
+              <p>${post.excerpt[currentLang]}</p>
+              <a class="text-link" href="blog/single.html?slug=${post.slug}"">
+                ${currentLang === "es" ? "Leer más" : "Read more"}
+              </a>
             </div>
           </article>
         `).join("");
@@ -73,15 +149,14 @@
           <article class="blog-card glass">
             <div class="blog-card-content">
               <span class="blog-tag">Error</span>
-              <h3>No se pudo cargar el blog</h3>
-              <p>Revisa que exista el archivo <strong>blog/posts.json</strong>.</p>
+              <h3>${currentLang === "es" ? "No se pudo cargar el blog" : "Could not load the blog"}</h3>
             </div>
           </article>
         `;
       }
     }
 
-    loadPosts();
+    document.addEventListener("DOMContentLoaded", loadPosts);
   </script>
 </body>
 </html>

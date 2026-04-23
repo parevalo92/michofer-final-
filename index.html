@@ -14,11 +14,13 @@
 <body>
   <div class="cursor-glow"></div>
 
-  <a class="floating-download" href="#contactus">Descargar App</a>
+  <a class="floating-download" href="#contactus" data-section="floating" data-value="download-app">
+    Descargar App
+  </a>
 
   <header class="site-header" id="header">
     <nav class="navbar container">
-      <a href="#" class="nav-logo">
+      <a href="index.html" class="nav-logo">
         <img src="img/logo.png" alt="MiChofer Logo" class="logoimg">
       </a>
 
@@ -34,8 +36,8 @@
         <li><a href="#hero" class="nav-link" data-section="header" data-value="home-menu">Inicio</a></li>
         <li><a href="#about" class="nav-link" data-section="header" data-value="about-menu">Sobre nosotros</a></li>
         <li><a href="#services" class="nav-link" data-section="header" data-value="services-menu">Servicios</a></li>
-        <li><a href="#how-it-works" class="nav-link">Cómo funciona</a></li>
-        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="#how-it-works" class="nav-link" data-section="header" data-value="how-menu">Cómo funciona</a></li>
+        <li><a href="blog.html" class="nav-link" data-section="header" data-value="blog-menu">Blog</a></li>
         <li><a href="#contactus" class="nav-link" data-section="header" data-value="contact-menu">Contáctanos</a></li>
 
         <div class="langbuttons">
@@ -47,7 +49,6 @@
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero-section" id="hero">
       <div class="hero-bg-orb orb-1"></div>
       <div class="hero-bg-orb orb-2"></div>
@@ -55,7 +56,7 @@
 
       <div class="container hero-layout">
         <div class="hero-copy reveal">
-          <span class="eyebrow">Premium Mobility • El Salvador</span>
+          <span class="eyebrow" data-section="hero" data-value="eyebrow">Premium Mobility • El Salvador</span>
           <h1 class="hero-title" data-section="hero" data-value="hero-title">
             MiChofer.sv es tu chofer
           </h1>
@@ -64,28 +65,28 @@
           </p>
 
           <ul class="hero-list">
-            <li>✅ One way, viaje de punto “a” a punto “b”</li>
-            <li>✅ VIP time rentals, viaja por hora con km ilimitados</li>
-            <li>✅ MiChofer es tu chofer por reservaciones</li>
+            <li data-section="hero" data-value="hero-list-1">✅ One way, viaje de punto “a” a punto “b”</li>
+            <li data-section="hero" data-value="hero-list-2">✅ VIP time rentals, viaja por hora con km ilimitados</li>
+            <li data-section="hero" data-value="hero-list-3">✅ MiChofer es tu chofer por reservaciones</li>
           </ul>
 
           <div class="hero-actions">
-            <a href="#contactus" class="btn btn-primary magnetic">Bajar la App</a>
-            <a href="#services" class="btn btn-secondary magnetic">Nuestros Servicios</a>
+            <a href="#contactus" class="btn btn-primary magnetic" data-section="hero" data-value="primary-btn">Bajar la App</a>
+            <a href="#services" class="btn btn-secondary magnetic" data-section="hero" data-value="secondary-btn">Nuestros Servicios</a>
           </div>
 
           <div class="hero-stats">
             <div class="stat-card glass reveal">
               <h3 class="counter" data-target="24">0</h3>
-              <p>Atención premium</p>
+              <p data-section="hero-stats" data-value="stat-1">Atención premium</p>
             </div>
             <div class="stat-card glass reveal">
               <h3 class="counter" data-target="100">0</h3>
-              <p>Servicio personalizado</p>
+              <p data-section="hero-stats" data-value="stat-2">Servicio personalizado</p>
             </div>
             <div class="stat-card glass reveal">
               <h3 class="counter" data-target="365">0</h3>
-              <p>Disponibilidad anual</p>
+              <p data-section="hero-stats" data-value="stat-3">Disponibilidad anual</p>
             </div>
           </div>
         </div>
@@ -99,20 +100,18 @@
       </div>
     </section>
 
-    <!-- LOGOS / TRUST BAR -->
     <section class="brands-section">
       <div class="container">
         <div class="brands-row glass reveal">
-          <span>Choferes verificados</span>
-          <span>Reservaciones premium</span>
-          <span>Vehículos modernos</span>
-          <span>Atención personalizada</span>
-          <span>Seguridad y puntualidad</span>
+          <span data-section="brands" data-value="brand-1">Choferes verificados</span>
+          <span data-section="brands" data-value="brand-2">Reservaciones premium</span>
+          <span data-section="brands" data-value="brand-3">Vehículos modernos</span>
+          <span data-section="brands" data-value="brand-4">Atención personalizada</span>
+          <span data-section="brands" data-value="brand-5">Seguridad y puntualidad</span>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
     <section class="about-section section-space" id="about">
       <div class="container split-layout">
         <div class="about-media reveal">
@@ -122,9 +121,9 @@
         </div>
 
         <div class="about-details reveal">
-          <span class="eyebrow">Sobre nosotros</span>
-          <h2 class="section-title">Una nueva forma de movilizarte</h2>
-          <p class="section-text">
+          <span class="eyebrow" data-section="about" data-value="eyebrow">Sobre nosotros</span>
+          <h2 class="section-title" data-section="about" data-value="title">Una nueva forma de movilizarte</h2>
+          <p class="section-text" data-section="about" data-value="text">
             Somos una empresa 100% salvadoreña que busca ofrecerte una experiencia de movilidad
             superior, con servicios diseñados para quienes buscan más que solo transporte.
           </p>
@@ -133,16 +132,16 @@
             <div class="feature-item glass">
               <i class="fa-solid fa-user-shield"></i>
               <div>
-                <h3>Nuestros chóferes</h3>
-                <p>Profesionales capacitados que brindan seguridad, puntualidad y servicio amable.</p>
+                <h3 data-section="about" data-value="feature-title-1">Nuestros chóferes</h3>
+                <p data-section="about" data-value="feature-text-1">Profesionales capacitados que brindan seguridad, puntualidad y servicio amable.</p>
               </div>
             </div>
 
             <div class="feature-item glass">
               <i class="fa-solid fa-car-side"></i>
               <div>
-                <h3>Nuestros vehículos</h3>
-                <p>Modernos, cómodos y en excelente estado para un trayecto confiable y placentero.</p>
+                <h3 data-section="about" data-value="feature-title-2">Nuestros vehículos</h3>
+                <p data-section="about" data-value="feature-text-2">Modernos, cómodos y en excelente estado para un trayecto confiable y placentero.</p>
               </div>
             </div>
           </div>
@@ -156,13 +155,12 @@
       </div>
     </section>
 
-    <!-- TRUST -->
     <section class="trust-section section-space">
       <div class="container">
         <div class="section-heading centered reveal">
-          <span class="eyebrow">Confianza & Seguridad</span>
-          <h2 class="section-title">Confianza y seguridad en cada viaje con MiChofer</h2>
-          <p class="section-text narrow">
+          <span class="eyebrow" data-section="trust" data-value="eyebrow">Confianza & Seguridad</span>
+          <h2 class="section-title" data-section="trust" data-value="title">Confianza y seguridad en cada viaje con MiChofer</h2>
+          <p class="section-text narrow" data-section="trust" data-value="text">
             En MiChofer, tu bienestar es nuestra prioridad. Cada trayecto está respaldado por
             procesos de verificación, estándares técnicos y atención profesional.
           </p>
@@ -171,105 +169,94 @@
         <div class="trust-cards">
           <article class="trust-card glass reveal">
             <div class="icon-wrap"><i class="fa-solid fa-id-card"></i></div>
-            <h3>Antecedentes verificados</h3>
-            <p>Todos nuestros choferes pasan por revisiones rigurosas antes de operar.</p>
+            <h3 data-section="trust" data-value="card-title-1">Antecedentes verificados</h3>
+            <p data-section="trust" data-value="card-text-1">Todos nuestros choferes pasan por revisiones rigurosas antes de operar.</p>
           </article>
 
           <article class="trust-card glass reveal">
             <div class="icon-wrap"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-            <h3>Inspecciones técnicas</h3>
-            <p>Vehículos revisados periódicamente para garantizar seguridad y comodidad.</p>
+            <h3 data-section="trust" data-value="card-title-2">Inspecciones técnicas</h3>
+            <p data-section="trust" data-value="card-text-2">Vehículos revisados periódicamente para garantizar seguridad y comodidad.</p>
           </article>
 
           <article class="trust-card glass reveal">
             <div class="icon-wrap"><i class="fa-solid fa-graduation-cap"></i></div>
-            <h3>Capacitación continua</h3>
-            <p>Choferes entrenados en atención al cliente y protocolos de seguridad.</p>
+            <h3 data-section="trust" data-value="card-title-3">Capacitación continua</h3>
+            <p data-section="trust" data-value="card-text-3">Choferes entrenados en atención al cliente y protocolos de seguridad.</p>
           </article>
 
           <article class="trust-card glass reveal">
             <div class="icon-wrap"><i class="fa-solid fa-shield-heart"></i></div>
-            <h3>Estándares premium</h3>
-            <p>Un servicio diseñado para elevar la experiencia de movilidad diaria.</p>
+            <h3 data-section="trust" data-value="card-title-4">Estándares premium</h3>
+            <p data-section="trust" data-value="card-text-4">Un servicio diseñado para elevar la experiencia de movilidad diaria.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
     <section class="services-section section-space" id="services">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Nuestros servicios</span>
-          <h2 class="section-title">Servicios diseñados para cada necesidad</h2>
+          <span class="eyebrow" data-section="services" data-value="eyebrow">Nuestros servicios</span>
+          <h2 class="section-title" data-section="services" data-value="title">Servicios diseñados para cada necesidad</h2>
         </div>
 
         <div class="services-grid">
           <article class="service-card glass reveal">
             <img src="img/service-1.png" alt="One way" class="service-image">
             <div class="service-content">
-              <h3>One way</h3>
-              <p>Para viajes express de punto a punto.</p>
-              <a href="#how-it-works" class="text-link">Conoce más</a>
+              <h3 data-section="services" data-value="service-title-1">Un viaje</h3>
+              <p data-section="services" data-value="service-text-1">Para viajes express de punto a punto.</p>
+              <a href="#how-it-works" class="text-link" data-section="services" data-value="service-link">Conoce más</a>
             </div>
           </article>
 
           <article class="service-card glass reveal">
-            <img src="img/service-2.png" alt="Outstation" class="service-image">
+            <img src="img/service-3.png" alt="viajes por hora" class="service-image">
             <div class="service-content">
-              <h3>Outstation</h3>
-              <p>Para viajes fuera de nuestra área de servicio regular.</p>
-              <a href="#how-it-works" class="text-link">Conoce más</a>
-            </div>
-          </article>
-
-          <article class="service-card glass reveal">
-            <img src="img/service-3.png" alt="VIP Time Rentals" class="service-image">
-            <div class="service-content">
-              <h3>VIP Time Rentals</h3>
-              <p>Vehículo y chofer a tu disposición, sin destino obligatorio.</p>
-              <a href="#how-it-works" class="text-link">Conoce más</a>
+              <h3 data-section="services" data-value="service-title-3">Viajes por hora</h3>
+              <p data-section="services" data-value="service-text-3">Vehículo y chofer a tu disposición, sin destino obligatorio.</p>
+              <a href="#how-it-works" class="text-link" data-section="services" data-value="service-link">Conoce más</a>
             </div>
           </article>
 
           <article class="service-card glass reveal">
             <img src="img/service-4.png" alt="MiChofer" class="service-image">
             <div class="service-content">
-              <h3>MiChofer</h3>
-              <p>Chofer a tu disposición para manejar tu propio vehículo.</p>
-              <a href="#how-it-works" class="text-link">Conoce más</a>
+              <h3 data-section="services" data-value="service-title-4">MiChofer</h3>
+              <p data-section="services" data-value="service-text-4">Chofer a tu disposición para manejar tu propio vehículo.</p>
+              <a href="#how-it-works" class="text-link" data-section="services" data-value="service-link">Conoce más</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SCROLL STORY -->
     <section class="story-section section-space" id="how-it-works">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Cómo funciona</span>
-          <h2 class="section-title">Una experiencia guiada por tecnología y servicio</h2>
+          <span class="eyebrow" data-section="story" data-value="eyebrow">Cómo funciona</span>
+          <h2 class="section-title" data-section="story" data-value="title">Una experiencia guiada por tecnología y servicio</h2>
         </div>
 
         <div class="story-layout">
           <div class="story-steps">
             <article class="story-step glass reveal">
               <span class="step-number">01</span>
-              <h3>Reserva en segundos</h3>
-              <p>Selecciona tu tipo de servicio y agenda tu movilidad con una experiencia simple.</p>
+              <h3 data-section="story" data-value="step-title-1">Reserva en segundos</h3>
+              <p data-section="story" data-value="step-text-1">Selecciona tu tipo de servicio y agenda tu movilidad con una experiencia simple.</p>
             </article>
 
             <article class="story-step glass reveal">
               <span class="step-number">02</span>
-              <h3>Confirma tu experiencia</h3>
-              <p>Recibe una atención clara, segura y orientada al detalle desde el primer contacto.</p>
+              <h3 data-section="story" data-value="step-title-2">Confirma tu experiencia</h3>
+              <p data-section="story" data-value="step-text-2">Recibe una atención clara, segura y orientada al detalle desde el primer contacto.</p>
             </article>
 
             <article class="story-step glass reveal">
               <span class="step-number">03</span>
-              <h3>Viaja con tranquilidad</h3>
-              <p>Con choferes preparados y vehículos cómodos, cada trayecto se siente premium.</p>
+              <h3 data-section="story" data-value="step-title-3">Viaja con tranquilidad</h3>
+              <p data-section="story" data-value="step-text-3">Con choferes preparados y vehículos cómodos, cada trayecto se siente premium.</p>
             </article>
           </div>
 
@@ -282,108 +269,117 @@
       </div>
     </section>
 
-    <!-- GALLERY / VIDEOS -->
     <section class="gallery-section section-space" id="gallery">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Demostraciones</span>
-          <h2 class="section-title">Descubre cómo funciona cada servicio</h2>
+          <span class="eyebrow" data-section="gallery" data-value="eyebrow">Demostraciones</span>
+          <h2 class="section-title" data-section="gallery" data-value="title">Descubre cómo funciona cada servicio</h2>
         </div>
 
         <div class="gallery-grid">
           <article class="gallery-card glass reveal">
-            <h3>One Way</h3>
+            <h3 data-section="gallery" data-value="card-title-1">One Way</h3>
             <video controls src="video/one-way.mp4"></video>
           </article>
 
           <article class="gallery-card glass reveal">
-            <h3>MiChofer</h3>
+            <h3 data-section="gallery" data-value="card-title-2">Viajes por hora</h3>
             <video controls src="video/michofer.mp4"></video>
           </article>
 
           <article class="gallery-card glass reveal">
-            <h3>VIP</h3>
+            <h3 data-section="gallery" data-value="card-title-3">Michofer(soo)</h3>
             <video controls src="video/vip.mp4"></video>
-          </article>
-
-          <article class="gallery-card glass reveal">
-            <h3>Outstation</h3>
-            <video controls src="video/outstation.mp4"></video>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- BLOG PREVIEW -->
     <section class="blog-preview section-space" id="blog-preview">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Blog</span>
-          <h2 class="section-title">Noticias, novedades y contenido editorial</h2>
-          <p class="section-text narrow">
-            Este apartado queda listo para que luego agregues artículos, noticias y actualizaciones.
-          </p>
+          <span class="eyebrow" data-section="blog-preview" data-value="eyebrow">Blog</span>
+          <h2 class="section-title" data-section="blog-preview" data-value="title">Noticias, novedades y contenido editorial</h2>
+          
         </div>
 
         <div class="blog-grid">
           <article class="blog-card glass reveal">
-            <img src="img/blog-placeholder.jpg" alt="Blog placeholder">
+            <img src="img/blg-title-img.png" alt="Blog placeholder">
             <div class="blog-card-content">
-              <span class="blog-tag">Próximamente</span>
-              <h3>Espacio listo para tus publicaciones</h3>
-              <p>Aquí podrás mostrar noticias, novedades, tips y contenido de marca.</p>
-              <a href="blog.html" class="text-link">Ir al blog</a>
+              
+              <h3 data-section="blog-preview" data-value="card-title">Espacio listo para tus publicaciones</h3>
+              <p data-section="blog-preview" data-value="card-text">Aquí podrás mostrar noticias, novedades, tips y contenido de marca.</p>
+              <a href="blog.html" class="text-link" data-section="blog-preview" data-value="card-link">Ir al blog</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="contact-section section-space" id="contactus">
       <div class="container contact-layout">
         <div class="contact-info-panel glass reveal">
-          <span class="eyebrow">Contáctanos</span>
-          <h2 class="section-title">Hablemos</h2>
+          <span class="eyebrow" data-section="contact" data-value="eyebrow">Contáctanos</span>
+          <h2 class="section-title" data-section="contact" data-value="title">Hablemos</h2>
 
           <ul class="contact-info-list">
-            <li><i class="fa-solid fa-location-dot"></i> Dirección de MiChofer</li>
-            <li><i class="fa-regular fa-envelope"></i> info@michofer.com</li>
-            <li><i class="fa-solid fa-phone"></i> +503 0000-0000</li>
-            <li><i class="fa-regular fa-clock"></i> Lunes a domingo</li>
-            <li><i class="fa-solid fa-globe"></i> www.michofer.sv</li>
+            <li><i class="fa-solid fa-location-dot"></i> <span data-section="contact" data-value="info-1">Dirección de MiChofer</span></li>
+            <li><i class="fa-regular fa-envelope"></i> <span>info@michofer.com</span></li>
+            <li><i class="fa-solid fa-phone"></i> <span>+503 0000-0000</span></li>
+            <li><i class="fa-regular fa-clock"></i> <span data-section="contact" data-value="info-4">Lunes a domingo</span></li>
+            <li><i class="fa-solid fa-globe"></i> <span>www.michofer.sv</span></li>
           </ul>
         </div>
 
         <form class="contact-form glass reveal">
-          <input type="text" placeholder="Tu nombre" class="form-input" required>
-          <input type="email" placeholder="Tu email" class="form-input" required>
-          <textarea placeholder="Tu mensaje" class="form-input" required></textarea>
-          <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+          <input type="text" placeholder="Tu nombre" class="form-input" data-section="contact-form" data-value="name-placeholder" required>
+          <input type="email" placeholder="Tu email" class="form-input" data-section="contact-form" data-value="email-placeholder" required>
+          <textarea placeholder="Tu mensaje" class="form-input" data-section="contact-form" data-value="message-placeholder" required></textarea>
+          <button class="btn btn-primary" type="submit" data-section="contact-form" data-value="submit-btn">Enviar mensaje</button>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer-section">
-    <div class="container footer-layout">
-      <div>
-        <img src="img/logomf.png" alt="MiChofer" class="footer-logo">
-        <p class="footer-copy">© 2026 MiChofer. Premium mobility experience.</p>
-      </div>
+  <footer class="footer-section premium-footer">
+    <div class="container">
+      <div class="footer-top glass">
+        <div class="footer-brand">
+          <img src="img/logomf.png" alt="MiChofer" class="footer-logo">
+          <p class="footer-copy" data-section="footer" data-value="copy">© 2026 MiChofer. Premium mobility experience.</p>
+          <p class="footer-description" data-section="footer" data-value="description">
+            Movilidad premium con atención personalizada, seguridad y servicio diseñado para cada trayecto.
+          </p>
+          <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
 
-      <div class="footer-links">
-        <a href="#hero">Inicio</a>
-        <a href="#services">Servicios</a>
-        <a href="blog.html">Blog</a>
-        <a href="#contactus">Contacto</a>
-      </div>
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-1-title">Navegación</h4>
+          <a href="#hero" data-section="footer" data-value="link-1">Inicio</a>
+          <a href="#services" data-section="footer" data-value="link-2">Servicios</a>
+          <a href="blog.html" data-section="footer" data-value="link-3">Blog</a>
+          <a href="#contactus" data-section="footer" data-value="link-4">Contacto</a>
+        </div>
 
-      <div class="download-us">
-        <p>Descarga nuestra app</p>
-        <div class="store-logos">
-          <a href="#"><img src="img/appstorelogo.png" alt="App Store"></a>
-          <a href="#"><img src="img/playstorelogo.png" alt="Play Store"></a>
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-2-title">Servicios</h4>
+          <a href="#services" data-section="footer" data-value="service-1">One way</a>
+          <a href="#services" data-section="footer" data-value="service-3">VIP Time Rentals</a>
+          <a href="#services" data-section="footer" data-value="service-4">MiChofer (SOON)</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-section="footer" data-value="col-3-title">Descarga la app</h4>
+          <p data-section="footer" data-value="download-title">Descarga nuestra app</p>
+          <div class="store-logos">
+            <a href="#"><img src="img/appstorelogo.png" alt="App Store"></a>
+            <a href="#"><img src="img/playstorelogo.png" alt="Play Store"></a>
+          </div>
         </div>
       </div>
     </div>

@@ -111,13 +111,17 @@ async function changeLanguage(lang) {
     const texts = await response.json();
 
     document.querySelectorAll("[data-section][data-value]").forEach(el => {
-      const section = el.dataset.section;
-      const value = el.dataset.value;
+  const section = el.dataset.section;
+  const value = el.dataset.value;
 
-      if (texts[section] && texts[section][value]) {
-        el.textContent = texts[section][value];
-      }
-    });
+  if (texts[section] && texts[section][value]) {
+    if (el.hasAttribute("placeholder")) {
+      el.setAttribute("placeholder", texts[section][value]);
+    } else {
+      el.textContent = texts[section][value];
+    }
+  }
+});
 
     languageButtons.forEach(btn => btn.classList.remove("active"));
     document.querySelector(`[data-language="${lang}"]`)?.classList.add("active");

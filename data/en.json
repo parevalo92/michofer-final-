@@ -1,32 +1,135 @@
 {
+  "floating": {
+    "download-app": "Download App"
+  },
   "header": {
     "home-menu": "Home",
     "about-menu": "About us",
     "services-menu": "Services",
-    "gallery-menu": "Gallery",
+    "how-menu": "How it works",
+    "blog-menu": "Blog",
     "contact-menu": "Contact us"
   },
   "hero": {
+    "eyebrow": "Premium Mobility • El Salvador",
     "hero-title": "MiChofer.sv is your driver",
     "hero-subtitle": "Travel with personalized attention",
-    "hero-description": "A new way to move around"
+    "hero-list-1": "✅ One way, point “a” to point “b” travel",
+    "hero-list-2": "✅ VIP time rentals, travel by the hour with unlimited km",
+    "hero-list-3": "✅ MiChofer is your driver by reservation",
+    "primary-btn": "Download the App",
+    "secondary-btn": "Our Services"
   },
-  "hero-botton": {
-    "order-now": "Download the App",
-    "contact-us": "Our Services"
+  "hero-stats": {
+    "stat-1": "Premium attention",
+    "stat-2": "Personalized service",
+    "stat-3": "Year-round availability"
   },
-  "about-section": {
-    "ab-title": "About us",
-    "ab-description": "We are a 100% Salvadoran company."
+  "brands": {
+    "brand-1": "Verified drivers",
+    "brand-2": "Premium reservations",
+    "brand-3": "Modern vehicles",
+    "brand-4": "Personalized attention",
+    "brand-5": "Safety and punctuality"
   },
-  "our-services": {
-    "os-title": "Our services",
-    "os-title0": "One way",
-    "os-title1": "Outstation",
-    "os-title2": "VIP Time Rentals",
-    "os-title3": "MiChofer",
-    "os-description0": "For express point-to-point trips",
-    "os-description2": "Vehicle and driver at your disposal with no mandatory destination",
-    "os-description3": "A driver at your disposal to drive your own vehicle."
+  "about": {
+    "eyebrow": "About us",
+    "title": "A new way to move around",
+    "text": "We are a 100% Salvadoran company seeking to offer you a superior mobility experience, with services designed for those looking for more than just transportation.",
+    "feature-title-1": "Our drivers",
+    "feature-text-1": "Trained professionals who provide safety, punctuality, and friendly service.",
+    "feature-title-2": "Our vehicles",
+    "feature-text-2": "Modern, comfortable, and in excellent condition for a reliable and pleasant ride."
+  },
+  "trust": {
+    "eyebrow": "Trust & Safety",
+    "title": "Trust and safety in every ride with MiChofer",
+    "text": "At MiChofer, your well-being is our priority. Every trip is backed by verification processes, technical standards, and professional service.",
+    "card-title-1": "Verified background checks",
+    "card-text-1": "All our drivers go through strict review processes before operating.",
+    "card-title-2": "Technical inspections",
+    "card-text-2": "Vehicles are checked periodically to guarantee safety and comfort.",
+    "card-title-3": "Continuous training",
+    "card-text-3": "Drivers are trained in customer service and safety protocols.",
+    "card-title-4": "Premium standards",
+    "card-text-4": "A service designed to elevate the daily mobility experience."
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "title": "Services designed for every need",
+    "service-title-1": "One way",
+    "service-text-1": "For express point-to-point rides.",
+    "service-title-2": "Outstation",
+    "service-text-2": "For trips outside our regular service area.",
+    "service-title-3": "VIP Time Rentals",
+    "service-text-3": "Vehicle and driver at your disposal, with no fixed destination.",
+    "service-title-4": "MiChofer",
+    "service-text-4": "A driver at your disposal to drive your own vehicle. (Soon)",
+    "service-link": "Learn more"
+  },
+  "story": {
+    "eyebrow": "How it works",
+    "title": "An experience guided by technology and service",
+    "step-title-1": "Book in seconds",
+    "step-text-1": "Select your service type and schedule your mobility with a simple experience.",
+    "step-title-2": "Confirm your experience",
+    "step-text-2": "Receive clear, safe, and detail-oriented attention from the first contact.",
+    "step-title-3": "Travel with peace of mind",
+    "step-text-3": "With prepared drivers and comfortable vehicles, every ride feels premium."
+  },
+  "gallery": {
+    "eyebrow": "Showcases",
+    "title": "Discover how each service works",
+    "card-title-1": "One Way",
+    "card-title-2": "VIP time rentals",
+    "card-title-3": "Michofer",
+    "card-title-4": "Outstation"
+  },
+  "blog-preview": {
+    "eyebrow": "Blog",
+    "title": "News, updates, and editorial content",
+    "text": "This section is ready for you to later add articles, news, and updates.",
+    "tag": "Coming soon",
+    "card-title": "Space ready for your publications",
+    "card-text": "Here you will be able to show news, updates, tips, and brand content.",
+    "card-link": "Go to blog"
+  },
+  "blog-page": {
+    "eyebrow": "Blog",
+    "title": "Articles and updates",
+    "text": "Explore news, launches, tips, and editorial content from MiChofer."
+  },
+  "post-page": {
+    "eyebrow": "Blog",
+    "title": "Article",
+    "text": "Read MiChofer news and editorial content."
+  },
+  "contact": {
+    "eyebrow": "Contact us",
+    "title": "Let's talk",
+    "info-1": "MiChofer address",
+    "info-4": "Monday to Sunday"
+  },
+  "contact-form": {
+    "name-placeholder": "Your name",
+    "email-placeholder": "Your email",
+    "message-placeholder": "Your message",
+    "submit-btn": "Send message"
+  },
+  "footer": {
+    "copy": "© 2026 MiChofer. Premium mobility experience.",
+    "description": "Premium mobility with personalized attention, safety, and service designed for every ride.",
+    "col-1-title": "Navigation",
+    "col-2-title": "Services",
+    "col-3-title": "Download the app",
+    "link-1": "Home",
+    "link-2": "Services",
+    "link-3": "Blog",
+    "link-4": "Contact",
+    "download-title": "Download our app",
+    "service-1": "One way",
+    "service-2": "Outstation",
+    "service-3": "VIP Time Rentals",
+    "service-4": "MiChofer"
   }
 }

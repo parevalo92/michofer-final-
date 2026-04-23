@@ -1,29 +1,86 @@
 [
   {
     "slug": "bienvenido-a-michofer",
-    "title": "Bienvenido al nuevo blog de MiChofer",
-    "excerpt": "Conoce el nuevo espacio donde compartiremos noticias, novedades y contenido útil sobre movilidad premium.",
-    "category": "Noticias",
+    "category": {
+      "es": "Noticias",
+      "en": "News"
+    },
+    "title": {
+      "es": "Bienvenido al nuevo blog de MiChofer",
+      "en": "Welcome to the new MiChofer blog"
+    },
+    "excerpt": {
+      "es": "Conoce el nuevo espacio donde compartiremos noticias, novedades y contenido útil sobre movilidad premium.",
+      "en": "Discover the new space where we will share news, updates, and useful content about premium mobility."
+    },
     "date": "2026-04-23",
-    "image": "img/blog-placeholder.jpg",
-    "content": "<p>Bienvenido al nuevo blog de MiChofer. Este espacio ha sido creado para compartir contigo noticias, novedades, consejos y actualizaciones sobre nuestros servicios.</p><p>Aquí podrás conocer más sobre nuestras modalidades de viaje, recomendaciones para movilizarte con comodidad y anuncios importantes sobre la evolución de nuestra plataforma.</p><p>Muy pronto estaremos publicando más contenido para mantenerte siempre informado.</p>"
+    "image": "img/img-blg.png",
+    "content": {
+      "es": "<p>Bienvenido al nuevo blog de MiChofer. Este espacio ha sido creado para compartir contigo noticias, novedades, consejos y actualizaciones sobre nuestros servicios.</p><p>Aquí podrás conocer más sobre nuestras modalidades de viaje, recomendaciones para movilizarte con comodidad y anuncios importantes sobre la evolución de nuestra plataforma.</p>",
+      "en": "<p>Welcome to the new MiChofer blog. This space was created to share news, updates, tips, and service announcements with you.</p><p>Here you will learn more about our travel options, recommendations for comfortable mobility, and important platform updates.</p>"
+    }
   },
   {
     "slug": "nuevo-servicio-vip",
-    "title": "Descubre nuestro servicio VIP Time Rentals",
-    "excerpt": "Una opción diseñada para quienes buscan un chofer y vehículo disponibles por hora con máxima flexibilidad.",
-    "category": "Servicios",
+    "category": {
+      "es": "Servicios",
+      "en": "Services"
+    },
+    "title": {
+      "es": "Descubre nuestro servicio VIP Time Rentals",
+      "en": "Discover our VIP Time Rentals service"
+    },
+    "excerpt": {
+      "es": "Una opción diseñada para quienes buscan un chofer y vehículo disponibles por hora con máxima flexibilidad.",
+      "en": "An option designed for those who want a driver and vehicle available by the hour with maximum flexibility."
+    },
     "date": "2026-04-24",
-    "image": "img/blog-vip.jpg",
-    "content": "<p>VIP Time Rentals es uno de los servicios más exclusivos de MiChofer. Está pensado para quienes necesitan un vehículo y un chofer a disposición durante varias horas, sin un trayecto fijo obligatorio.</p><p>Este servicio es ideal para reuniones de negocios, eventos especiales, visitas a múltiples destinos o simplemente para quienes desean mayor comodidad y control de su tiempo.</p><p>Con MiChofer VIP Time Rentals, la experiencia de movilidad se adapta completamente a tus necesidades.</p>"
+    "image": "img/img-blg1.png",
+    "content": {
+      "es": "<p>VIP Time Rentals es uno de los servicios más exclusivos de MiChofer. Está pensado para quienes necesitan un vehículo y un chofer a disposición durante varias horas.</p><p>Es ideal para reuniones de negocios, eventos especiales y múltiples destinos en una sola jornada.</p>",
+      "en": "<p>VIP Time Rentals is one of MiChofer's most exclusive services. It is designed for those who need a vehicle and a driver available for several hours.</p><p>It is ideal for business meetings, special events, and multiple destinations in a single day.</p>"
+    }
   },
   {
     "slug": "tips-para-un-viaje-seguro",
-    "title": "5 tips para disfrutar un viaje más seguro y cómodo",
-    "excerpt": "Algunas recomendaciones simples para aprovechar mejor tu experiencia de movilidad con MiChofer.",
-    "category": "Consejos",
+    "category": {
+      "es": "Consejos",
+      "en": "Tips"
+    },
+    "title": {
+      "es": "5 tips para disfrutar un viaje más seguro y cómodo",
+      "en": "5 tips for a safer and more comfortable ride"
+    },
+    "excerpt": {
+      "es": "Algunas recomendaciones simples para aprovechar mejor tu experiencia de movilidad con MiChofer.",
+      "en": "Some simple recommendations to make the most of your mobility experience with MiChofer."
+    },
     "date": "2026-04-25",
-    "image": "img/blog-seguridad.jpg",
-    "content": "<p>Viajar con comodidad también implica tomar en cuenta ciertos detalles antes de iniciar tu trayecto.</p><ul><li>Reserva con anticipación cuando tengas una agenda definida.</li><li>Confirma el tipo de servicio que mejor se adapta a tu necesidad.</li><li>Ten lista la información de tu destino para agilizar la salida.</li><li>Si tu viaje incluye varias paradas, notifícalo desde el inicio.</li><li>Disfruta el trayecto con la tranquilidad de contar con atención profesional.</li></ul><p>En MiChofer trabajamos para que cada experiencia sea segura, eficiente y personalizada.</p>"
+    "image": "img/img-blg2.png",
+    "content": {
+      "es": "<p>Viajar con comodidad también implica tomar en cuenta ciertos detalles antes de iniciar tu trayecto.</p><ul><li>Reserva con anticipación.</li><li>Confirma tu servicio.</li><li>Ten clara tu ruta.</li></ul>",
+      "en": "<p>Traveling comfortably also means considering a few details before starting your ride.</p><ul><li>Book in advance.</li><li>Confirm your service.</li><li>Keep your route clear.</li></ul>"
+    }
+  },
+  {
+    "slug": "como-hacer-un-viaje-por-hora",
+    "category": {
+      "es": "Consejos",
+      "en": "Tips"
+    },
+    "title": {
+      "es": "Te explicamos como hacer un viaje por hora",
+      "en": "We explain how to make a trip per hour."
+    },
+    "excerpt": {
+      "es": "Tienes que estar seguro de estar dentro de la zona de servicio, de lo contrario no podras pedir tu viaje por hora",
+      "en": "You need to make sure you're within the service area, otherwise you won't be able to request your hourly ride"
+    },
+    "date": "2026-04-25",
+    "image": "img/img-blg2.png",
+    "content": {
+      "es": "Cada ves que realices un viaje por hora recuerda que debes realizarlo con 1h minimo de anticipación, nosotros intentaremos gestionar el viaje ates de ese tiempo estimado, pero si hay mucha demanda o tenemos conductores ocupados notificaremos que será en la hora exacta, de lo contrario no te preocupes",
+      "en": "Each time you book an hourly trip, remember to do so at least 1 hour in advance. We will try to schedule the trip before that estimated time, but if there is high demand or our drivers are busy, we will notify you that it will be at the exact time. Otherwise, don't worry."
+    }
   }
 ]
