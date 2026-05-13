@@ -284,6 +284,9 @@ ul {
   gap: 14px;
   margin-top: 34px;
 }
+.hero-video {
+  border-radius: 50px;
+}
 
 .btn {
   display: inline-flex;
