@@ -130,6 +130,9 @@
     "service-1": "One way",
     "service-2": "Outstation",
     "service-3": "VIP Time Rentals",
-    "service-4": "MiChofer"
+    "service-4": "MiChofer",
+    "col-4-title": "Policies",
+    "policy-users": "User Policies",
+    "policy-drivers": "Driver Policies"
   }
 }

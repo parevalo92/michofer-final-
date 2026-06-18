@@ -130,6 +130,10 @@
     "service-1": "Un viaje",
     "service-2": "Outstation",
     "service-3": "Viajes por hora",
-    "service-4": "MiChofer"
+    "service-4": "MiChofer",
+    "col-4-title": "Políticas",
+    "policy-users": "Políticas para Usuarios",
+    "policy-drivers": "Políticas para Conductores"
   }
+  
 }

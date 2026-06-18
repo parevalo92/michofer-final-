@@ -785,6 +785,16 @@ textarea.form-input {
   color: #14B8A6;
 }
 
+.footer-column a {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--text-soft);
+  transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #a8c0ff;
+}
 .store-logos {
   display: flex;
   gap: 10px;
